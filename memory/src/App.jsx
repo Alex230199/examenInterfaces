@@ -1,14 +1,9 @@
-
-const ESTADOS = {
-  OCULTA, SELECCIONADA, ACERTADA
-}
-
-const tipos = {corazon, estrella, gota, hoja, luna, nube, rayo, sol}
+const tipos = ["corazon", "estrella", "gota", "hoja", "luna", "nube", "rayo", "sol"]
 
 function barajar(){
 
   const monton =[]
-  for ( let i = 0; i < tipos.legth; i++){
+  for ( let i = 0; i < tipos.length; i++){
 
   
 
