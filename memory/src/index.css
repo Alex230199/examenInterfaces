@@ -1,0 +1,18 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, 'Segoe UI', Roboto, sansa-serif;
+    background: #ffffff;
+    color: #1a1a1b;
+}
+
+.juego {
+
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 16px;
+    text-align: center;
+}

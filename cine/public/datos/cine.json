@@ -1,0 +1,247 @@
+{
+  "nombre": "Cines del Muelle",
+  "direccion": "Calle del Muelle 12, 33402 Avilés",
+  "telefono": "985 000 123",
+  "proyecciones": [
+    {
+      "horaComienzo": "16:30",
+      "horaFin": "18:22",
+      "duracion": 112,
+      "pelicula": {
+        "nombre": "El faro del norte",
+        "director": "Lucía Arbesú",
+        "resumen": "Una farera jubilada recibe la visita de un joven que asegura haber visto luz en el faro abandonado durante una tormenta.",
+        "url": "/carteles/el-faro-del-norte.svg"
+      },
+      "sala": {
+        "numero": 1,
+        "asientos": 180
+      }
+    },
+    {
+      "horaComienzo": "19:15",
+      "horaFin": "21:07",
+      "duracion": 112,
+      "pelicula": {
+        "nombre": "El faro del norte",
+        "director": "Lucía Arbesú",
+        "resumen": "Una farera jubilada recibe la visita de un joven que asegura haber visto luz en el faro abandonado durante una tormenta.",
+        "url": "/carteles/el-faro-del-norte.svg"
+      },
+      "sala": {
+        "numero": 1,
+        "asientos": 180
+      }
+    },
+    {
+      "horaComienzo": "22:00",
+      "horaFin": "23:52",
+      "duracion": 112,
+      "pelicula": {
+        "nombre": "El faro del norte",
+        "director": "Lucía Arbesú",
+        "resumen": "Una farera jubilada recibe la visita de un joven que asegura haber visto luz en el faro abandonado durante una tormenta.",
+        "url": "/carteles/el-faro-del-norte.svg"
+      },
+      "sala": {
+        "numero": 1,
+        "asientos": 180
+      }
+    },
+    {
+      "horaComienzo": "16:00",
+      "horaFin": "18:08",
+      "duracion": 128,
+      "pelicula": {
+        "nombre": "La última órbita",
+        "director": "Marcos Peláez",
+        "resumen": "La tripulación de una estación espacial debe decidir quién regresa a la Tierra cuando solo queda combustible para una cápsula.",
+        "url": "/carteles/la-ultima-orbita.svg"
+      },
+      "sala": {
+        "numero": 2,
+        "asientos": 120
+      }
+    },
+    {
+      "horaComienzo": "18:45",
+      "horaFin": "20:53",
+      "duracion": 128,
+      "pelicula": {
+        "nombre": "La última órbita",
+        "director": "Marcos Peláez",
+        "resumen": "La tripulación de una estación espacial debe decidir quién regresa a la Tierra cuando solo queda combustible para una cápsula.",
+        "url": "/carteles/la-ultima-orbita.svg"
+      },
+      "sala": {
+        "numero": 2,
+        "asientos": 120
+      }
+    },
+    {
+      "horaComienzo": "21:30",
+      "horaFin": "23:38",
+      "duracion": 128,
+      "pelicula": {
+        "nombre": "La última órbita",
+        "director": "Marcos Peláez",
+        "resumen": "La tripulación de una estación espacial debe decidir quién regresa a la Tierra cuando solo queda combustible para una cápsula.",
+        "url": "/carteles/la-ultima-orbita.svg"
+      },
+      "sala": {
+        "numero": 2,
+        "asientos": 120
+      }
+    },
+    {
+      "horaComienzo": "16:00",
+      "horaFin": "17:37",
+      "duracion": 97,
+      "pelicula": {
+        "nombre": "Verano en Avilés",
+        "director": "Sara Menéndez",
+        "resumen": "Tres amigas pasan su último verano juntas antes de la universidad entre la ría, las fiestas y un secreto familiar.",
+        "url": "/carteles/verano-en-aviles.svg"
+      },
+      "sala": {
+        "numero": 3,
+        "asientos": 90
+      }
+    },
+    {
+      "horaComienzo": "18:15",
+      "horaFin": "19:52",
+      "duracion": 97,
+      "pelicula": {
+        "nombre": "Verano en Avilés",
+        "director": "Sara Menéndez",
+        "resumen": "Tres amigas pasan su último verano juntas antes de la universidad entre la ría, las fiestas y un secreto familiar.",
+        "url": "/carteles/verano-en-aviles.svg"
+      },
+      "sala": {
+        "numero": 3,
+        "asientos": 90
+      }
+    },
+    {
+      "horaComienzo": "22:15",
+      "horaFin": "23:52",
+      "duracion": 97,
+      "pelicula": {
+        "nombre": "Verano en Avilés",
+        "director": "Sara Menéndez",
+        "resumen": "Tres amigas pasan su último verano juntas antes de la universidad entre la ría, las fiestas y un secreto familiar.",
+        "url": "/carteles/verano-en-aviles.svg"
+      },
+      "sala": {
+        "numero": 4,
+        "asientos": 60
+      }
+    },
+    {
+      "horaComienzo": "13:30",
+      "horaFin": "15:14",
+      "duracion": 104,
+      "pelicula": {
+        "nombre": "Código rojo",
+        "director": "Iván Cuesta",
+        "resumen": "Una programadora descubre un fallo en el sistema de semáforos de la ciudad y solo tiene una noche para corregirlo.",
+        "url": "/carteles/codigo-rojo.svg"
+      },
+      "sala": {
+        "numero": 2,
+        "asientos": 120
+      }
+    },
+    {
+      "horaComienzo": "17:45",
+      "horaFin": "19:29",
+      "duracion": 104,
+      "pelicula": {
+        "nombre": "Código rojo",
+        "director": "Iván Cuesta",
+        "resumen": "Una programadora descubre un fallo en el sistema de semáforos de la ciudad y solo tiene una noche para corregirlo.",
+        "url": "/carteles/codigo-rojo.svg"
+      },
+      "sala": {
+        "numero": 4,
+        "asientos": 60
+      }
+    },
+    {
+      "horaComienzo": "20:00",
+      "horaFin": "21:44",
+      "duracion": 104,
+      "pelicula": {
+        "nombre": "Código rojo",
+        "director": "Iván Cuesta",
+        "resumen": "Una programadora descubre un fallo en el sistema de semáforos de la ciudad y solo tiene una noche para corregirlo.",
+        "url": "/carteles/codigo-rojo.svg"
+      },
+      "sala": {
+        "numero": 4,
+        "asientos": 60
+      }
+    },
+    {
+      "horaComienzo": "22:30",
+      "horaFin": "00:14",
+      "duracion": 104,
+      "pelicula": {
+        "nombre": "Código rojo",
+        "director": "Iván Cuesta",
+        "resumen": "Una programadora descubre un fallo en el sistema de semáforos de la ciudad y solo tiene una noche para corregirlo.",
+        "url": "/carteles/codigo-rojo.svg"
+      },
+      "sala": {
+        "numero": 3,
+        "asientos": 90
+      }
+    },
+    {
+      "horaComienzo": "14:45",
+      "horaFin": "16:11",
+      "duracion": 86,
+      "pelicula": {
+        "nombre": "El bosque que canta",
+        "director": "Nerea Villar",
+        "resumen": "Película de animación: un zorro sordo aprende a escuchar el bosque a través de las vibraciones de los árboles.",
+        "url": "/carteles/el-bosque-que-canta.svg"
+      },
+      "sala": {
+        "numero": 1,
+        "asientos": 180
+      }
+    },
+    {
+      "horaComienzo": "16:00",
+      "horaFin": "17:26",
+      "duracion": 86,
+      "pelicula": {
+        "nombre": "El bosque que canta",
+        "director": "Nerea Villar",
+        "resumen": "Película de animación: un zorro sordo aprende a escuchar el bosque a través de las vibraciones de los árboles.",
+        "url": "/carteles/el-bosque-que-canta.svg"
+      },
+      "sala": {
+        "numero": 4,
+        "asientos": 60
+      }
+    },
+    {
+      "horaComienzo": "20:30",
+      "horaFin": "21:56",
+      "duracion": 86,
+      "pelicula": {
+        "nombre": "El bosque que canta",
+        "director": "Nerea Villar",
+        "resumen": "Película de animación: un zorro sordo aprende a escuchar el bosque a través de las vibraciones de los árboles.",
+        "url": "/carteles/el-bosque-que-canta.svg"
+      },
+      "sala": {
+        "numero": 3,
+        "asientos": 90
+      }
+    }
+  ]
+}

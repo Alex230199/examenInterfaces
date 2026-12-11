@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+<rect width="400" height="600" fill="#ff9f1c"/><circle cx="300" cy="140" r="55" fill="#ffe66d"/><path d="M0 300 Q100 250 200 300 T400 300 V410 H0z" fill="#2ec4b6"/><path d="M0 330 Q100 290 200 330 T400 330 V410 H0z" fill="#1b998b"/>
+<text x="200" y="470" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#fff3d6">VERANO</text>
+<text x="200" y="520" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#fff3d6">EN AVILÉS</text>
+<text x="200" y="570" text-anchor="middle" font-family="sans-serif" font-size="16" letter-spacing="4" fill="#fff3d6" opacity=".8">CINES DEL MUELLE</text></svg>

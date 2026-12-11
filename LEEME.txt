@@ -1,0 +1,14 @@
+EXAMEN UNIDAD 2 - REACT
+
+1. Trabaja en la carpeta examenInterfaces del Escritorio. Contiene dos proyectos
+   ya preparados (React, Vite, Bootstrap y Vitest):
+     memory  -> ejercicio 1 (las imagenes estan en public/imagenes)
+     cine    -> ejercicio 2 (cine.json en public/datos y los carteles en public/carteles)
+2. Durante la primera media hora hay internet. Abre un terminal en cada proyecto y ejecuta:
+     npm install
+     npm run dev
+   Comprueba que los dos arrancan antes de que se corte la conexion.
+3. Para las pruebas:  npm test
+4. Entrega: en los ultimos 15 minutos vuelve a haber internet. Comprime la carpeta
+   examenInterfaces en un zip SIN las carpetas node_modules ni dist de los proyectos
+   y subelo a la tarea del examen en Moodle.

@@ -1,0 +1,3 @@
+export const ESTADOS = {
+    COULTA, SELECCIONADA, ACERTADA
+}

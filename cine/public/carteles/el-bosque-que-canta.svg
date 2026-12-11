@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+<rect width="400" height="600" fill="#1b4332"/><polygon points="80,330 130,170 180,330" fill="#40916c"/><polygon points="160,330 220,140 280,330" fill="#52b788"/><polygon points="250,330 300,190 350,330" fill="#2d6a4f"/><circle cx="320" cy="110" r="26" fill="#d8f3dc"/>
+<text x="200" y="470" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#d8f3dc">EL BOSQUE</text>
+<text x="200" y="520" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#d8f3dc">QUE CANTA</text>
+<text x="200" y="570" text-anchor="middle" font-family="sans-serif" font-size="16" letter-spacing="4" fill="#d8f3dc" opacity=".8">CINES DEL MUELLE</text></svg>
