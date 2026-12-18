@@ -1,62 +1,90 @@
 import { useEffect, useState } from 'react'
 import Cabecera from './components/Cabecera.jsx'
 import ListaTarjetasPeliculas from './components/ListaTarjetasPeliculas.jsx'
-
+import Carousel from './components/Carousel.jsx'
 
 function getPeliculasFromProyecciones(proyecciones) {
-const peliculas =[]
-const nombresPeliculas = []
+  if (!Array.isArray(proyecciones)) return []
 
-for (const proyeccion of proyecciones) {
-  if (!nombresPeliculas.includes(proyeccion.pelicula.nombre)) {
-    peliculas.push(proyeccion.pelicula)
-    nombresPeliculas.push(proyeccion.pelicula.nombre)
+  const peliculas = []
+  const nombresPeliculas = []
+
+  for (const proyeccion of proyecciones) {
+    const pelicula = proyeccion?.pelicula
+    if (pelicula?.nombre && !nombresPeliculas.includes(pelicula.nombre)) {
+      peliculas.push(pelicula)
+      nombresPeliculas.push(pelicula.nombre)
+    }
   }
-  
+
+  return peliculas
 }
 
-return peliculas
-
-
-}
 function App() {
+  const [cine, setCine] = useState(null)
+  const [error, setError] = useState(null)
+  const [peliculaElegida, setPeliculaElegida] = useState(null)
 
-const [Cine, setCine] = useState([])
-const[error, setError] = useState(null)
-// fetch data from the JSON file   
   useEffect(() => {
-  fetch ('https://jsonplaceholder.typicode.com/users')
-  .then((response) => response.json())
-  .then((data) => {
-    console.log(data)
-    setCine(data)
-  })
+    fetch('/datos/cine.json')
+      .then((response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`)
+        return response.json()
+      })
+      .then((data) => setCine(data))
+      .catch((error) => {
+        console.error('Error al obtener los datos:', error)
+        setError(error)
+      })
+  }, [])
 
-  .catch((error) => {
-    console.error('Error al obtner los datos:', error)
-    setError(error)
-  })
-  },[])
+  function onElegirPelicula(pelicula) {
+    setPeliculaElegida(pelicula)
+  }
 
   if (error) {
-    return <div>Error al cargar los datos: {error.message}  </div>
+    return <div>Error al cargar los datos: {error.message}</div>
   }
-  else if (Cine ===null || Cine.length === 0){
-    return <div>Cargando datos... </div>
+
+  if (cine === null) {
+    return <div>Cargando datos...</div>
   }
-  else {
-    return (
-      <>
-      <Cabecera nombre={Cine.nombre} direccion={Cine.direccion} telefono={Cine.telefono} />
-        <main className="container">
-      
-      <h2>Peliculas en cartelera</h2>
-      <ListaTarjetasPeliculas peliculas={getPeliculasFromProyecciones(Cine.proyecciones)} onElegirPelicula={handleElegirPelicula} />
-    </main>
+
+  const proyecciones = cine.proyecciones ?? []
+  const proyeccionesElegidas = peliculaElegida
+    ? proyecciones.filter((proyeccion) => proyeccion.pelicula?.nombre === peliculaElegida.nombre)
+    : []
+
+  return (
+    <>
+      <Cabecera nombre={cine.nombre} direccion={cine.direccion} telefono={cine.telefono} />
+      <main className="container">
+        <h1>{cine.nombre}</h1>
+        <Carousel peliculas={getPeliculasFromProyecciones(proyecciones)} onElegirPelicula={onElegirPelicula} />
+        <p>{cine.direccion}</p>
+        <h2>Películas en cartelera</h2>
+        <ListaTarjetasPeliculas
+          peliculas={getPeliculasFromProyecciones(proyecciones)}
+          onElegirPelicula={onElegirPelicula}
+          
+        />
+
+        {peliculaElegida && (
+          <section className="mt-4">
+            <h3>Salas y horarios: {peliculaElegida.nombre}</h3>
+            {proyeccionesElegidas.map((proyeccion) => (
+              <p key={`${proyeccion.sala.numero}-${proyeccion.horaComienzo}`}>
+                Sala {proyeccion.sala.numero}: {proyeccion.horaComienzo} - {proyeccion.horaFin}
+              </p>
+            ))}
+          </section>
+        )}
+      </main>
     </>
-    )
-  }
+
+)
 }
+
 
 
 export default App

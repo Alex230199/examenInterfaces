@@ -5,7 +5,7 @@ function TarjetaPelicula ({nombre, director, onElegirPelicula, urlImagen}){
             <div className="card-body">
                 <h3 className="card-title">{nombre}</h3>
                 <p className="card-text">{director}</p>
-                <button type ="button" className="btn btn-primary onClick ={onElegirPelicula">
+                <button type="button" className="btn btn-primary" onClick={onElegirPelicula}>
                     Salas y Horarios
                 </button>
             </div>
