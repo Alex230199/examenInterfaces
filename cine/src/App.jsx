@@ -1,10 +1,66 @@
-function App() {
-  return (
-    //<main className="container py-4">
-      //<h1>Cartelera</h1>
-    //</main>
+import { useEffect, useState } from 'react'
+import Cabecera from './components/Cabecera.jsx'
+import ListaTarjetasPeliculas from './components/ListaTarjetasPeliculas.jsx'
 
-    <main className = "container py-4">
+
+function getPeliculasFromProyecciones(proyecciones) {
+const peliculas =[]
+const nombresPeliculas = []
+
+for (const proyeccion of proyecciones) {
+  if (!nombresPeliculas.includes(proyeccion.pelicula.nombre)) {
+    peliculas.push(proyeccion.pelicula)
+    nombresPeliculas.push(proyeccion.pelicula.nombre)
+  }
+  
+}
+
+return peliculas
+
+
+}
+function App() {
+
+const [Cine, setCine] = useState([])
+const[error, setError] = useState(null)
+// fetch data from the JSON file   
+  useEffect(() => {
+  fetch ('https://jsonplaceholder.typicode.com/users')
+  .then((response) => response.json())
+  .then((data) => {
+    console.log(data)
+    setCine(data)
+  })
+
+  .catch((error) => {
+    console.error('Error al obtner los datos:', error)
+    setError(error)
+  })
+  },[])
+
+  if (error) {
+    return <div>Error al cargar los datos: {error.message}  </div>
+  }
+  else if (Cine ===null || Cine.length === 0){
+    return <div>Cargando datos... </div>
+  }
+  else {
+    return (
+      <>
+      <Cabecera nombre={Cine.nombre} direccion={Cine.direccion} telefono={Cine.telefono} />
+        <main className="container">
+      
+      <h2>Peliculas en cartelera</h2>
+      <ListaTarjetasPeliculas peliculas={getPeliculasFromProyecciones(Cine.proyecciones)} onElegirPelicula={handleElegirPelicula} />
+    </main>
+    </>
+    )
+  }
+}
+
+
+export default App
+  /*  <main className = "container py-4">
 <nav class = "navbar navbar-expand-md bg-dark" data-bs-theme="dark">
     <div class="container">
         <a class= "navbar-brand" href = "#">Cines Colmo</a>
@@ -150,5 +206,4 @@ function App() {
 
   )
 }
-
-export default App
+*/
